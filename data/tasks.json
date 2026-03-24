@@ -1,0 +1,334 @@
+[
+  {
+    "id": "08e09bce-fa9c-41c3-bd57-9b0c40a4692c",
+    "name": "Session Cleanup",
+    "type": "database_cleanup",
+    "payload": {
+      "table": "user_sessions"
+    },
+    "priority": 1,
+    "status": "completed",
+    "scheduled_at": "2026-03-24T11:11:00+05:30",
+    "started_at": "2026-03-24T11:11:00.1591091+05:30",
+    "completed_at": "2026-03-24T11:11:00.3317191+05:30",
+    "created_at": "2026-03-24T11:10:00.4088364+05:30",
+    "updated_at": "2026-03-24T11:11:00.3317191+05:30",
+    "result": {
+      "records_deleted": 150,
+      "table": "user_sessions"
+    },
+    "tags": [
+      "maintenance",
+      "database"
+    ],
+    "max_retries": 0,
+    "retry_count": 0,
+    "retry_delay": 0,
+    "retry_backoff": 2,
+    "cron_expr": "* * * * *",
+    "next_run_at": "2026-03-24T11:11:00+05:30",
+    "is_recurring": true,
+    "worker_id": "worker-004"
+  },
+  {
+    "id": "2c079172-8f2f-4613-8b7f-d80908f34762",
+    "name": "Session Cleanup",
+    "type": "database_cleanup",
+    "payload": {
+      "table": "user_sessions"
+    },
+    "priority": 1,
+    "status": "pending",
+    "scheduled_at": "2026-03-24T11:14:00+05:30",
+    "created_at": "2026-03-24T11:13:00.4562728+05:30",
+    "updated_at": "2026-03-24T11:13:00.4562728+05:30",
+    "tags": [
+      "maintenance",
+      "database"
+    ],
+    "max_retries": 0,
+    "retry_count": 0,
+    "retry_delay": 0,
+    "retry_backoff": 2,
+    "cron_expr": "* * * * *",
+    "next_run_at": "2026-03-24T11:14:00+05:30",
+    "is_recurring": true
+  },
+  {
+    "id": "393cd31f-7dce-43e8-a87f-6ad7cab4e9a5",
+    "name": "Welcome Email",
+    "type": "email_notification",
+    "payload": {
+      "subject": "Welcome!",
+      "to": "alice@example.com"
+    },
+    "priority": 10,
+    "status": "completed",
+    "scheduled_at": "2026-03-24T11:09:22.9591564+05:30",
+    "started_at": "2026-03-24T11:09:22.9618012+05:30",
+    "completed_at": "2026-03-24T11:09:23.0611203+05:30",
+    "created_at": "2026-03-24T11:09:22.9591564+05:30",
+    "updated_at": "2026-03-24T11:09:23.0611203+05:30",
+    "result": {
+      "delivered": true,
+      "message_id": "msg_1774330763061"
+    },
+    "tags": [
+      "email",
+      "onboarding"
+    ],
+    "metadata": {
+      "environment": "production"
+    },
+    "max_retries": 0,
+    "retry_count": 0,
+    "retry_delay": 0,
+    "retry_backoff": 2,
+    "is_recurring": false,
+    "worker_id": "worker-002"
+  },
+  {
+    "id": "25da443a-642a-4a51-bd60-48b3cdb42156",
+    "name": "Sales Report",
+    "type": "report_generation",
+    "payload": {
+      "report_type": "sales_monthly"
+    },
+    "priority": 5,
+    "status": "completed",
+    "scheduled_at": "2026-03-24T11:09:32.8826195+05:30",
+    "started_at": "2026-03-24T11:09:32.9590268+05:30",
+    "completed_at": "2026-03-24T11:09:33.6888419+05:30",
+    "created_at": "2026-03-24T11:09:22.9618012+05:30",
+    "updated_at": "2026-03-24T11:09:33.6888419+05:30",
+    "error": "report service temporarily unavailable",
+    "result": {
+      "generated": true,
+      "pages": 45,
+      "report_id": "rpt_1774330773688",
+      "report_type": "sales_monthly"
+    },
+    "tags": [
+      "reports",
+      "finance"
+    ],
+    "max_retries": 3,
+    "retry_count": 1,
+    "retry_delay": 2000000000,
+    "retry_backoff": 2,
+    "is_recurring": false,
+    "timeout": 10000000000,
+    "worker_id": "worker-003"
+  },
+  {
+    "id": "0711df08-1484-46fa-98f9-9088fe62caf0",
+    "name": "Cache Warmup [ap-south]",
+    "type": "cache_warmup",
+    "payload": {
+      "region": "ap-south"
+    },
+    "priority": 5,
+    "status": "completed",
+    "scheduled_at": "2026-03-24T11:09:22.9834828+05:30",
+    "started_at": "2026-03-24T11:09:22.9933099+05:30",
+    "completed_at": "2026-03-24T11:09:23.3561238+05:30",
+    "created_at": "2026-03-24T11:09:22.9834828+05:30",
+    "updated_at": "2026-03-24T11:09:23.3561238+05:30",
+    "result": {
+      "keys_warmed": 111,
+      "region": "ap-south"
+    },
+    "tags": [
+      "cache",
+      "infrastructure"
+    ],
+    "max_retries": 0,
+    "retry_count": 0,
+    "retry_delay": 0,
+    "retry_backoff": 2,
+    "is_recurring": false,
+    "worker_id": "worker-001"
+  },
+  {
+    "id": "a3779db4-7b1f-404e-8da7-b32090cebcfd",
+    "name": "Session Cleanup",
+    "type": "database_cleanup",
+    "payload": {
+      "table": "user_sessions"
+    },
+    "priority": 1,
+    "status": "completed",
+    "scheduled_at": "2026-03-24T11:10:00+05:30",
+    "started_at": "2026-03-24T11:10:00.1591616+05:30",
+    "completed_at": "2026-03-24T11:10:00.4088364+05:30",
+    "created_at": "2026-03-24T11:09:22.9933099+05:30",
+    "updated_at": "2026-03-24T11:10:00.4088364+05:30",
+    "result": {
+      "records_deleted": 383,
+      "table": "user_sessions"
+    },
+    "tags": [
+      "maintenance",
+      "database"
+    ],
+    "max_retries": 0,
+    "retry_count": 0,
+    "retry_delay": 0,
+    "retry_backoff": 2,
+    "cron_expr": "* * * * *",
+    "next_run_at": "2026-03-24T11:10:00+05:30",
+    "is_recurring": true,
+    "worker_id": "worker-005"
+  },
+  {
+    "id": "6f371443-93db-4b9c-8c33-b97337bb0279",
+    "name": "Session Cleanup",
+    "type": "database_cleanup",
+    "payload": {
+      "table": "user_sessions"
+    },
+    "priority": 1,
+    "status": "completed",
+    "scheduled_at": "2026-03-24T11:12:00+05:30",
+    "started_at": "2026-03-24T11:12:00.1588054+05:30",
+    "completed_at": "2026-03-24T11:12:00.4624196+05:30",
+    "created_at": "2026-03-24T11:11:00.3317191+05:30",
+    "updated_at": "2026-03-24T11:12:00.4624196+05:30",
+    "result": {
+      "records_deleted": 628,
+      "table": "user_sessions"
+    },
+    "tags": [
+      "maintenance",
+      "database"
+    ],
+    "max_retries": 0,
+    "retry_count": 0,
+    "retry_delay": 0,
+    "retry_backoff": 2,
+    "cron_expr": "* * * * *",
+    "next_run_at": "2026-03-24T11:12:00+05:30",
+    "is_recurring": true,
+    "worker_id": "worker-001"
+  },
+  {
+    "id": "58e45921-ffbd-458d-936c-9513a72290e6",
+    "name": "Session Cleanup",
+    "type": "database_cleanup",
+    "payload": {
+      "table": "user_sessions"
+    },
+    "priority": 1,
+    "status": "completed",
+    "scheduled_at": "2026-03-24T11:13:00+05:30",
+    "started_at": "2026-03-24T11:13:00.1591296+05:30",
+    "completed_at": "2026-03-24T11:13:00.4562728+05:30",
+    "created_at": "2026-03-24T11:12:00.4624196+05:30",
+    "updated_at": "2026-03-24T11:13:00.4562728+05:30",
+    "result": {
+      "records_deleted": 546,
+      "table": "user_sessions"
+    },
+    "tags": [
+      "maintenance",
+      "database"
+    ],
+    "max_retries": 0,
+    "retry_count": 0,
+    "retry_delay": 0,
+    "retry_backoff": 2,
+    "cron_expr": "* * * * *",
+    "next_run_at": "2026-03-24T11:13:00+05:30",
+    "is_recurring": true,
+    "worker_id": "worker-002"
+  },
+  {
+    "id": "2e9a5c70-f87e-405a-b48f-9bba6fae14ed",
+    "name": "Customer Data Export",
+    "type": "data_export",
+    "payload": {
+      "format": "csv",
+      "table": "customers"
+    },
+    "priority": 5,
+    "status": "completed",
+    "scheduled_at": "2026-03-24T11:09:22.9671407+05:30",
+    "started_at": "2026-03-24T11:09:22.9698813+05:30",
+    "completed_at": "2026-03-24T11:09:23.1789665+05:30",
+    "created_at": "2026-03-24T11:09:22.9671407+05:30",
+    "updated_at": "2026-03-24T11:09:23.1789665+05:30",
+    "result": {
+      "file_size_kb": 883,
+      "format": "csv",
+      "rows_exported": 8834
+    },
+    "tags": [
+      "export",
+      "data"
+    ],
+    "max_retries": 3,
+    "retry_count": 0,
+    "retry_delay": 3000000000,
+    "retry_backoff": 1.5,
+    "is_recurring": false,
+    "worker_id": "worker-005"
+  },
+  {
+    "id": "afa1dbc7-4a39-4160-9a5f-1a8c48299bb7",
+    "name": "Cache Warmup [us-east]",
+    "type": "cache_warmup",
+    "payload": {
+      "region": "us-east"
+    },
+    "priority": 10,
+    "status": "completed",
+    "scheduled_at": "2026-03-24T11:09:22.971297+05:30",
+    "started_at": "2026-03-24T11:09:22.9786344+05:30",
+    "completed_at": "2026-03-24T11:09:23.2279485+05:30",
+    "created_at": "2026-03-24T11:09:22.971297+05:30",
+    "updated_at": "2026-03-24T11:09:23.2279485+05:30",
+    "result": {
+      "keys_warmed": 230,
+      "region": "us-east"
+    },
+    "tags": [
+      "cache",
+      "infrastructure"
+    ],
+    "max_retries": 0,
+    "retry_count": 0,
+    "retry_delay": 0,
+    "retry_backoff": 2,
+    "is_recurring": false,
+    "worker_id": "worker-004"
+  },
+  {
+    "id": "d42d9f2d-86ee-402e-ba46-ff857cdd7286",
+    "name": "Cache Warmup [eu-west]",
+    "type": "cache_warmup",
+    "payload": {
+      "region": "eu-west"
+    },
+    "priority": 5,
+    "status": "completed",
+    "scheduled_at": "2026-03-24T11:09:22.9786344+05:30",
+    "started_at": "2026-03-24T11:09:22.9834828+05:30",
+    "completed_at": "2026-03-24T11:09:23.1621391+05:30",
+    "created_at": "2026-03-24T11:09:22.9786344+05:30",
+    "updated_at": "2026-03-24T11:09:23.1621391+05:30",
+    "result": {
+      "keys_warmed": 173,
+      "region": "eu-west"
+    },
+    "tags": [
+      "cache",
+      "infrastructure"
+    ],
+    "max_retries": 0,
+    "retry_count": 0,
+    "retry_delay": 0,
+    "retry_backoff": 2,
+    "is_recurring": false,
+    "worker_id": "worker-003"
+  }
+]
